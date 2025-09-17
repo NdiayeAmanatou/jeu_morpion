@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projet javascript</title>
+    <link rel="stylesheet" href="projet.css">
+</head>
+<body>
+        <div class="container">
+            <img src="image 5.JPG" class="background">
+            <h1>Bienvenue dans le jeu du Morpion !</h1>
+            <div>
+                    <p style="width: 37%;"> Un jeu de stratégie classique où le premier à 
+                      aligner trois symboles ou plus gagne.
+                      Le jeu se joue sur une grille de 3x3.
+                      Il peut être joué entre deux joueurs, chacun prenant un tour 
+                      pour marquer un symbole. </p>
+            </div>
+            <p><h3>TIC-TAC-TOE....</h3></p>
+            <br>
+            <button id="btn"> Goo !!</button>
+        </div>
+        <div class="form">
+          <img src="image 5.JPG" class="background">
+            <form>
+                <fieldset>
+                  <legend>Parametres du Jeu</legend>
+                  <div class="div-label"><br><br>
+                    <label class="lab" for="player1">Nom joueur 1 (X) :</label>
+                  </div>
+                  <div class="div-input">
+                    <input class="inp"  type="text" id="player1" name="player1" placeholder=" ">
+                  </div>
+                  <div class="div-label">
+                    <label class="lab"for="player2">Nom joueur 2 (O) :</label>
+                  </div> 
+                  <div class="div-input">
+                    <input class="inp" type="text" id="player2" name="player2" placeholder=" " >
+                  </div>                
+                  <div class="div-label">
+                    <label class="lab" for="grid-size">Dimension de la grille :</label>
+                  </div>
+                  <div class="div-input">
+                    <input class="inp" type="number" id="grid-size" value="3" min="3" max="5">
+                  </div><br>
+                  
+                  <div class="div-btn">
+                    <button type="button" id="but">Page d'accueil</button>
+                    <button type="button" id="start-game">Commencer le jeu</button> 
+                 </div>
+                </fieldset>
+                
+            </form>  
+        </div>
+
+      <div class="game-container" style="display:none;">
+        <img src="image 5.JPG" class="background">
+          <fieldset>
+            <legend >Jeu en cours...</legend>
+          <div class="info-section">
+            <br>
+            <br>
+              <h2>Informations</h2>
+              <p><span>Joueur 1 :</span> <span id="player1-info"></span></p>
+              <p><span>Joueur 2 :</span> <span id="player2-info"></span></p>
+              <p><span>Dimension de la grille :</span> <span id="grid-info"></span></p>
+          </div>
+          <div class="grid-section">
+              <h2>Grille</h2>
+              <div class="grid" id="game-grid"></div>
+          </div>
+      
+          <div class="turn-info">
+            <br>
+              <p>Tour : <span id="current-turn"></span></p>
+              <p>Nombre de tours : <span id="rounds-count">0</span></p>
+          </div>
+          <button id="retour-btn">Retour</button>
+          </fieldset>
+      </div>
+      
+
+      <div class="result-container" style="display:none;">
+        <img src="image 5.JPG" class="background">
+        <h2>Résultat de la partie</h2>
+        <strong><p id="winner-info"></p></strong></p>
+        <p id="rounds-info"></p>
+        <br>
+        <button id="restart-game">Rejouer</button>
+    </div>
+
+        <script src="projet.js" type="text/javascript"></script>
+</body>
+</html>
